@@ -1,0 +1,33 @@
+body {
+  height: 100vh;
+  background-color: rgb(44, 42, 42);
+  color: beige;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+a {
+  text-decoration: none;
+  color: beige;
+  font-size: 50px;
+  font-weight: 700;
+}
+
+a:hover {
+  background: linear-gradient(
+    100deg,
+    rgb(212, 255, 0),
+    orange,
+    rgb(255, 128, 0)
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#root {
+  border: 3px solid beige;
+  border-radius: 15px;
+  padding: 3rem;
+}
